@@ -22,7 +22,7 @@ My focus is **full-stack development**: **Java** on the backend and **Angular, R
 Forks I keep to study production-grade patterns and contribute improvements back, with full credit to the original author, [Dimitri Monteiro](https://github.com/dimitrimonteiro):
 
 - **[clinicflow-api](https://github.com/CarlosDRRocha/clinicflow-api)** — multi-tenant clinic scheduling API (Java 21, Spring Boot 3, PostgreSQL, JWT, Testcontainers).
-- **[finanZas](https://github.com/CarlosDRRocha/finanZas)** — personal finance manager: Spring Boot API, React dashboard and WhatsApp bot.
+- **[finanZas](https://github.com/CarlosDRRocha/finanZas)** — personal finance manager: Spring Boot API, React dashboard, WhatsApp bot, and my ongoing [Angular + TypeScript frontend migration](https://github.com/CarlosDRRocha/finanZas-frontend/tree/main/angular).
 
 ## Stack
 
