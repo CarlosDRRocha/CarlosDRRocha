@@ -2,13 +2,13 @@
 
 Full-stack developer based in Brasília, Brazil (UTC-3), with 3–4 years of hands-on experience building and managing complete web applications, from database and APIs to the user interface. I currently lead a development division, coordinating multiple applications and a team of developers.
 
-My core stack is **Java** on the backend and **Angular, React, TypeScript and Next.js** on the frontend, with **PostgreSQL and MySQL** underneath. Right now I'm focused on **Jenkins, DevOps, CI/CD pipelines, microservices and automated tests**.
+My focus is **full-stack development**: **Java** on the backend and **Angular, React, TypeScript and Next.js** on the frontend, with **PostgreSQL and MySQL** underneath — taking features end to end, from database design and APIs to the interface people actually use. Jenkins, CI/CD pipelines, microservices and automated tests support that work, they are not the headline.
 
 ## What I build
 
 - Full-stack web applications and REST APIs with Java, Spring and relational databases
 - Angular, React and Next.js frontends with TypeScript, Node.js and Tailwind CSS
-- Automated delivery pipelines and testing practices for production systems
+- End-to-end features for production systems, with automated tests and CI/CD as supporting practices
 
 ## Selected work
 
@@ -19,6 +19,8 @@ My core stack is **Java** on the backend and **Angular, React, TypeScript and Ne
 
 ## Currently studying and improving
 
+Forks I keep to study production-grade patterns and contribute improvements back, with full credit to the original author, [Dimitri Monteiro](https://github.com/dimitrimonteiro):
+
 - **[clinicflow-api](https://github.com/CarlosDRRocha/clinicflow-api)** — multi-tenant clinic scheduling API (Java 21, Spring Boot 3, PostgreSQL, JWT, Testcontainers).
 - **[finanZas](https://github.com/CarlosDRRocha/finanZas)** — personal finance manager: Spring Boot API, React dashboard and WhatsApp bot.
 
@@ -27,7 +29,7 @@ My core stack is **Java** on the backend and **Angular, React, TypeScript and Ne
 **Backend:** Java · Spring · Node.js · Python (Flask, Django) · GraphQL
 **Frontend:** Angular · React · Next.js · TypeScript · JavaScript · Tailwind CSS · Bootstrap · HTML5
 **Data:** PostgreSQL · MySQL
-**DevOps & quality:** Jenkins · CI/CD pipelines · microservices · automated tests
+**Delivery & quality (supporting):** Jenkins · CI/CD pipelines · microservices · automated tests
 **Also:** Figma · Photoshop · Illustrator · After Effects · Premiere Pro
 
 ## Working with me
